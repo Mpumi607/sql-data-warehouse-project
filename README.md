@@ -1,21 +1,21 @@
 Data Warehouse and Analytics Project
-Welcome to the Data Warehouse and Analytics Project repository! 🚀
+Welcome to the Data Warehouse and Analytics Project repository!
 This project demonstrates a comprehensive data warehousing and analytics solution, from building a data warehouse to generating actionable insights. Designed as a portfolio project, it highlights industry best practices in data engineering and analytics.
 
-🏗️ Data Architecture
+Data Architecture
 <img width="1052" height="543" alt="data_architecture" src="https://github.com/user-attachments/assets/784af8f2-d819-44bd-8d70-36f106e16ded" />
 1. Bronze Layer: Stores raw data as-is from the source systems. Data is ingested from CSV Files into SQL Server Database.
 2. Silver Layer: This layer includes data cleansing, standardization, and normalization processes to prepare data for analysis.
 3. Gold Layer: Houses business-ready data modeled into a star schema required for reporting and analytics.
 
-📖 Project Overview
+Project Overview
 This project involves:
 
 Data Architecture: Designing a Modern Data Warehouse Using Medallion Architecture Bronze, Silver, and Gold layers.
 ETL Pipelines: Extracting, transforming, and loading data from source systems into the warehouse.
 Data Modeling: Developing fact and dimension tables optimized for analytical queries.
 Analytics & Reporting: Creating SQL-based reports and dashboards for actionable insights.
-🎯 This repository is an excellent resource for professionals and students looking to showcase expertise in:
+This repository is an excellent resource for professionals and students looking to showcase expertise in:
 
 SQL Development
 Data Architect
@@ -45,12 +45,15 @@ Product Performance
 Sales Trends
 These insights empower stakeholders with key business metrics, enabling strategic decision-making.
 
-📂 Repository Structure
+Repository Structure
 <img width="933" height="482" alt="Repo" src="https://github.com/user-attachments/assets/b9ddff0e-1072-4479-8126-4244ab61e1d5" />
 
 
-🌟 About Me
-Hi, I’m Andile Khosa, a BCom Information Systems graduate with a passion for technology. I enjoy working on projects that solve real-world problems and learning new technologies along the way. I’m particularly interested in frontend development, data management, and creating systems that improve everyday experiences.
+About Me
 
-Let's stay in touch! Feel free to connect with me on the following platform: 
-https://www.linkedin.com/in/andile-Silawule-499460250/
+Hi, I’m Nompumelelo Ndala, an Information Systems graduate currently pursuing an Honours degree in Information Systems. I am passionate about technology and enjoy working on projects that transform data into meaningful insights and support informed decision-making. My interests include data analytics, business intelligence, data warehousing, database management, and information systems development.
+
+Feel free to connect with me on the following platform:
+
+www.linkedin.com/in/nompumelelo-ndala-487848413
+
